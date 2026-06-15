@@ -1,4 +1,4 @@
-## 👋 Olá, sou Vinícius Vianna
+## 👋 Olá,
 
 Pesquisador e desenvolvedor brasileiro. Crio ferramentas estatísticas, agrícolas e financeiras de código aberto — todas gratuitas, sem ads intrusivos, em português e dinamarquês.
 
